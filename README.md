@@ -44,7 +44,7 @@ curl -X GET 'http://127.0.0.1:8080/v1/groups/+49123456789' | python -m json.tool
 - `GROUP_INTERNAL_ID`: Group's `internal_id`
 
 ```bash
-export SIGNAL_SERVICE="127.0.0.1"
+export SIGNAL_SERVICE="localhost:8080"
 export PHONE_NUMBER="+49123456789"
 export GROUP_ID="group.qwerqwerqwerqwerqwerqwerqweqwer=="
 export GROUP_INTERNAL_ID="asdfasdfasdfasdf="
